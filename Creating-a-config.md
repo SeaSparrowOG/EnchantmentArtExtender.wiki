@@ -73,6 +73,9 @@ Mandatory. The name of the swap, used for debugging. Also helps keep things slig
 Mandatory. This is the FormID of the art that will be applied when the actor equips a matching weapon in their left hand.
 - Right
 Mandatory. This is the FormID of the art that will be applied when the actor equips a matching weapon in their right hand.
+
+Here I want you to notice how example 1 (Greatsword) is a 2-handed weapon. As such, it can only be equipped in the right hand. If you want to use a weapon of this type, or a weapon that can only be equipped in the right or left hand, you should STILL define both the left and right fields. They can use the same art, or an invalid art.
+
 - WeaponKeywords
 Mandatory. This is an array of keywords that they weapon needs to have.
 
