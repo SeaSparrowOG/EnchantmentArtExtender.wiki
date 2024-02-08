@@ -8,7 +8,7 @@ Arts are, in essence, abilities with magic hit effects that are dynamically appl
 These were formatted using Vibrant Weapons as a base. Right now, the plugin does not validate them to make sure they work, but will do so in a near release.
 ## Rules - Top Level
 Now that you have your art ready, you must create a config file to have it apply in the game. There are 2 sections inside the config file, the top level and the swap data. This section will go over the top level.
-`
+```json
 {
   "MinimumVersion":1,
   "Exclusive": true,
@@ -20,7 +20,7 @@ Now that you have your art ready, you must create a config file to have it apply
     ...
   ]
 }
-`
+```
 For now, ignore "SwapData".
 - MinimumVersion
 Optional. The minimum version of the framework required by the config file. If missing, it is presumed to be 1. If the framework is outdated, this config will not be loaded. In order to get the framework's version, simply add its Major, Minor, and Patch numbers up which you can find in Documents/My Games/Skyrim Special Edition/SKSE/EnchantmentEffectsExtender.log. It will look like this: Plugin Version: 1.0.0. 
