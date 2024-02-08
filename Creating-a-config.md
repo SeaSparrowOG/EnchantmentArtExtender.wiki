@@ -29,3 +29,51 @@ Optional. If true, the swaps in the folder will be considered "exclusive". If a 
 Mandatory. An array containing strings. The swaps inside this config file will only be applied if the enchantments have ALL keywords.
 - ArtSource
 Mandatory. The name of the mod that contains the specified arts. Applies to all swaps in the file.
+## Rules - Swap Data
+This is where the rules for the weapons are defined.
+```json
+{
+  "SwapData": [
+    {
+      "SwordFireSwap": {
+        "Left": "0x804",
+        "Right": "0x805",
+        "WeaponKeywords": [
+          "WeapTypeSword"
+        ]
+      }
+    },
+    {
+      "GreatswordFireSwap": {
+        "Left": "0x806",
+        "Right": "0x806",
+        "WeaponKeywords": [
+          "WeapTypeGreatsword"
+        ]
+      }
+    }
+  ]
+}
+```
+SwapData is an array of objects. Each object is an individual swap. Let's take a look at a specific object to keep things readable:
+```json
+{
+  "SwordFireSwap": {
+    "Left": "0x804",
+    "Right": "0x805",
+    "WeaponKeywords": [
+      "WeapTypeSword"
+    ]
+  }
+}
+```
+- SwordFireSwap
+Mandatory. The name of the swap, used for debugging. Also helps keep things slightly more readable. The JSON standard doesn't allow for comments anymore, so this is a decent middle ground.
+- Left
+Mandatory. This is the FormID of the art that will be applied when the actor equips a matching weapon in their left hand.
+- Right
+Mandatory. This is the FormID of the art that will be applied when the actor equips a matching weapon in their right hand.
+- WeaponKeywords
+Mandatory. This is an array of keywords that they weapon needs to have.
+
+There are a few undocumented fields that are valid and will have an effect but are not fully tested yet (ExcludedWeaponKeywords, RequiredWeapons, ExcludedWeapons). You can see how they are read in cache.cpp if you REALLY want to use them.
