@@ -17,7 +17,6 @@ Now that you have your art ready, you must create a config file to have it apply
   ],
   "ArtSource":"AwesomeMod.esp",
   "SwapData": [
-    ...
   ]
 }
 ```
